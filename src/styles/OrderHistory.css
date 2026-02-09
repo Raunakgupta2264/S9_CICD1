@@ -1,0 +1,229 @@
+/* ===== Order History Page ===== */
+
+.order-history {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.order-history__title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0 0 0.25rem;
+}
+
+.order-history__subtitle {
+    color: #64748b;
+    margin: 0 0 2rem;
+}
+
+/* Empty State */
+.order-history__empty {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: #f8fafc;
+    border: 2px dashed #e2e8f0;
+    border-radius: 16px;
+}
+
+.order-history__empty .empty-icon {
+    font-size: 4rem;
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+}
+
+.order-history__empty h2 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 0 0 0.5rem;
+}
+
+.order-history__empty p {
+    color: #64748b;
+    margin: 0 0 1.5rem;
+}
+
+.order-history__empty .empty-cta {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.order-history__empty .empty-cta:hover {
+    background: #1e293b;
+    transform: translateY(-1px);
+}
+
+/* Order List */
+.order-history__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Order Card */
+.order-card {
+    background: var(--white);
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.order-card__header {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1.25rem;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+@media (min-width: 640px) {
+    .order-card__header {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.order-card__header>div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.order-card__header .label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+}
+
+.order-card__header .value {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.order-card__status {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    color: var(--status-color);
+    text-transform: capitalize;
+}
+
+.order-card__status svg {
+    font-size: 1rem;
+}
+
+/* Order Items */
+.order-card__items {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem;
+    overflow-x: auto;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 200px;
+    padding: 0.5rem;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.order-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.order-item__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.order-item__name {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.order-item__meta {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.order-item--more {
+    min-width: auto;
+    padding: 0.75rem 1rem;
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Order Footer */
+.order-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.order-card__delivery {
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.order-card__delivery .delivered {
+    color: #22c55e;
+    font-weight: 600;
+}
+
+.order-card__action {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.order-card__action:hover {
+    color: var(--primary-color);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .order-history__title {
+        font-size: 1.5rem;
+    }
+
+    .order-card__items {
+        flex-direction: column;
+    }
+
+    .order-item {
+        min-width: auto;
+    }
+}

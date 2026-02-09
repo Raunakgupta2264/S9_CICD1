@@ -1,0 +1,65 @@
+:root {
+  /* Meesho-inspired Pink Theme */
+  --primary-color: #9f2089;
+  /* Meesho signature deep pink/magenta */
+  --secondary-color: #e91e63;
+  /* Bright pink accent */
+  --accent-color: #ff6b9d;
+  /* Light pink highlight */
+  --text-color: #333333;
+  /* Dark gray text */
+  --bg-color: #fafafa;
+  /* Light warm gray background */
+  --white: #ffffff;
+  --pink-light: #fce4ec;
+  /* Very light pink */
+  --pink-medium: #f8bbd9;
+  /* Medium pink */
+  --purple-deep: #7b1fa2;
+  /* Deep purple accent */
+  --shadow-sm: 0 1px 3px rgba(159, 32, 137, 0.08);
+  --shadow-md: 0 4px 12px rgba(159, 32, 137, 0.12);
+  --shadow-lg: 0 10px 25px rgba(159, 32, 137, 0.15);
+  --radius: 0.625rem;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* App layout for sticky footer */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+ul {
+  list-style: none;
+}
