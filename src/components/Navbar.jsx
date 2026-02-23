@@ -84,7 +84,8 @@ const Navbar = () => {
 
                     {/* Brand */}
                     <div className="nav-brand">
-                        <Link to="/shop" className="nav-logo">ShipKart</Link>
+                        <Link to="/" className="nav-logo">ShipKart</Link>
+                        <Link to="/shop" className="nav-link desktop-only">Shop</Link>
                         <Link to="/founder" className="nav-link desktop-only">Our Story</Link>
                     </div>
 
@@ -126,7 +127,7 @@ const Navbar = () => {
                                 </button>
                             </div>
                         ) : (
-                            <Link to="/" className="icon-btn" title="Login">
+                            <Link to="/login" className="icon-btn" title="Login">
                                 <FaUser />
                             </Link>
                         )}
@@ -198,7 +199,7 @@ const Navbar = () => {
                             <FaSignOutAlt /> Logout
                         </button>
                     ) : (
-                        <Link to="/" className="mobile-login-btn" onClick={closeMobileMenu}>
+                        <Link to="/login" className="mobile-login-btn" onClick={closeMobileMenu}>
                             <FaUser /> Login
                         </Link>
                     )}

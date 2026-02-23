@@ -7,6 +7,7 @@ import PrivateRoute from './components/PrivateRoute';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import Home from './pages/Home';
+import LandingPage from './pages/LandingPage';
 import ProductDetails from './pages/ProductDetails';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
@@ -23,7 +24,7 @@ import { WishlistProvider } from './context/WishlistContext';
 
 const MainLayout = () => {
   const location = useLocation();
-  const isLoginPage = location.pathname === '/' || location.pathname === '/signup' || location.pathname === '/forgot-password';
+  const isLoginPage = location.pathname === '/login' || location.pathname === '/signup' || location.pathname === '/forgot-password';
 
   return (
     <div className="app">
@@ -31,7 +32,8 @@ const MainLayout = () => {
       <main className="main-content">
         <Routes>
           {/* Public Routes */}
-          <Route path="/" element={<Login />} />
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/login" element={<Login />} />
           <Route path="/shop" element={<Home />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />

@@ -6,7 +6,7 @@ const PrivateRoute = () => {
 
     if (loading) return <div>Loading...</div>; // Or a proper spinner component
 
-    return user ? <Outlet /> : <Navigate to="/" replace />;
+    return user ? <Outlet /> : <Navigate to="/login" replace />;
 };
 
 export default PrivateRoute;

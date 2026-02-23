@@ -18,8 +18,8 @@ const NotFound = () => {
                 </p>
 
                 <div className="not-found-actions">
-                    <Link to="/shop" className="btn-primary">
-                        <FaHome /> Go to Shop
+                    <Link to="/" className="btn-primary">
+                        <FaHome /> Go Home
                     </Link>
                     <Link to="/shop" className="btn-secondary">
                         <FaSearch /> Search Products
